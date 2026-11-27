@@ -1,0 +1,16 @@
+{
+  "name": "aula-exemplo-jp-ia",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm run install:frontend && npm run install:backend",
+    "install:frontend": "npm --prefix frontend install",
+    "install:backend": "npm --prefix backend install",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:menu-api": "npm --prefix backend run dev",
+    "start:menu-api": "npm --prefix backend run start",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:frontend": "npm --prefix frontend test",
+    "test:menu-api": "npm --prefix backend test"
+  }
+}
